@@ -41,7 +41,7 @@ export default function Button({
       aria-busy={isLoading}
       className={`
         inline-flex items-center justify-center gap-3
-        rounded-md font-semibold
+        rounded-md cursor-pointer font-semibold
         transition-all duration-300
         disabled:opacity-60 disabled:cursor-not-allowed
         ${variants[variant] || variants.primary}
