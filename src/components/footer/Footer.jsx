@@ -33,7 +33,7 @@ export default function Footer() {
 
             <div className="flex items-center gap-5 mt-7">
               <a
-                href="#"
+                href="https://www.facebook.com/Hossidev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -43,7 +43,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="#"
+                href="https://www.instagram.com/hossidev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
@@ -53,7 +53,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="#"
+                href="https://www.linkedin.com/hossidev"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
@@ -63,7 +63,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="#"
+                href="https://wa.me/244924034804"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"
@@ -139,7 +139,7 @@ export default function Footer() {
               <div className="flex items-center gap-3">
                 <i className="fas fa-envelope text-hossidev-light" />
                 <span className="text-sm text-hossidev-light">
-                  contacto@hossidev.com
+                  geral@hossidev.com
                 </span>
               </div>
 
