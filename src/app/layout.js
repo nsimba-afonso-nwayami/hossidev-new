@@ -12,9 +12,27 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: "HOSSIDEV",
-
-  description: "Site da hossidev",
+  metadataBase: new URL("https://hossidev-new.vercel.app"),
+  title: {
+    default: "HOSSIDEV | Soluções Tecnológicas e Inovação",
+    template: "%s | HOSSIDEV",
+  },
+  description:
+  "A HOSSIDEV é uma empresa de tecnologia dedicada à concepção, desenvolvimento e implementação de soluções tecnológicas. Actuamos nas áreas de software, infraestruturas de redes, segurança electrónica e consultoria, combinando conhecimento técnico e inovação para apoiar a transformação digital e a eficiência dos negócios.",
+  applicationName: "HOSSIDEV",
+  openGraph: {
+    type: "website",
+    locale: "pt_AO",
+    siteName: "HOSSIDEV",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
 };
 
 export default function RootLayout({ children }) {
